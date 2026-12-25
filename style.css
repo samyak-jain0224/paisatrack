@@ -38,3 +38,8 @@ input[type=file]{display:block;margin-top:8px;width:100%}
 @media(max-width:760px){main{padding:24px 16px 112px}.page-head{gap:12px;margin-bottom:22px}.brand-mark{width:40px;height:40px;flex-basis:40px;border-radius:13px}nav{inset:auto 0 0;width:100%;height:auto;flex-direction:row;overflow-x:auto;gap:5px;padding:8px 8px calc(8px + env(safe-area-inset-bottom));border-right:0;border-top:1px solid var(--line);background:#0d1726f5;backdrop-filter:blur(16px)}nav:before{display:none}nav button{width:auto;min-width:max-content;justify-content:center;padding:10px 13px;font-size:12px}form{grid-template-columns:1fr}section{padding:15px;border-radius:15px}}
 @media(min-width:761px) and (max-width:980px){main{padding-left:232px;padding-right:20px}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+
+.install-callout{max-width:850px;display:flex;align-items:center;justify-content:space-between;gap:14px;margin:0 0 22px;padding:14px 16px;border:1px solid #6ee7b744;border-radius:16px;background:linear-gradient(110deg,#153b36,#14283a)}
+.install-callout div{display:grid;gap:2px}.install-callout strong{font-size:14px;color:var(--mint)}.install-callout small{font-size:12px}
+.install-callout button{white-space:nowrap;padding:10px 16px}
+@media(max-width:420px){.install-callout{align-items:flex-start;flex-direction:column}.install-callout button{width:100%}}
